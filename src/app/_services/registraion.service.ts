@@ -58,6 +58,7 @@ export class RegistraionService {
   public register(user: User) {
     this.http.post(API + '/api/Authorization/Register', user).subscribe((success: any) => {
       this.user = success;
+      this.userData = success;
       localStorage.setItem('token', success.accessToken);
       localStorage.setItem('isLogin', 'true');
       localStorage.setItem('userId', success.permlink ? success.permlink : success.guId ? success.guId : success.id);

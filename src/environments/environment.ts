@@ -4,7 +4,13 @@
 
 export const environment = {
   production: false,
-  api: "https://api.rgi.games"
+  api: "https://api.rgi.games",
+  /** When true every API call is answered by the in-browser mock backend (no network). */
+  useMocks: false,
+  /** Pre-filled login form values (empty by default). */
+  loginDefaults: { email: '', password: '' },
+  /** Hint shown under the login form (mock builds only). */
+  demoHint: ''
 };
 
 /*

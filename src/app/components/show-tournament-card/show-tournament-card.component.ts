@@ -11,7 +11,7 @@ import { TournamentService } from 'src/app/_services/tournament.service';
 })
 export class ShowTournamentCardComponent implements OnInit {
   @Input() tournament: any = {
-    logo: '../../../assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
+    logo: 'assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
     name: "Tournament",
     startDate: "2020/12/01",
     endDate: '2021/12/01',

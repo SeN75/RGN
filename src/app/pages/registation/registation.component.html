@@ -24,7 +24,7 @@
       </div>
     </div>
     <div class="registration_form_" [formGroup]="loginForm" *ngIf="registraionSrv.showForm == 'login'">
-      <img src="../../../assets/images/logoRJ_.png" class="logo">
+      <img src="assets/images/logoRJ_.png" class="logo">
       <h2>{{'FORM.login' | translate}}</h2>
       <div class="w-100 login" dir="rtl">
         <mat-form-field class="input mt-5 " appearance="outline">
@@ -41,11 +41,12 @@
       <button mat-raised-button color="primary" (click)="login()">
         <span>{{'FORM.login' | translate}}</span>
       </button>
+      <p class="demo-hint" *ngIf="demoHint" dir="ltr">{{demoHint}}</p>
 
     </div>
 
     <div class="registration_form_" [formGroup]="userInfoForm" *ngIf="registraionSrv.showForm == 'userData'">
-      <img src="../../../assets/images/logoRJ_.png" class="logo">
+      <img src="assets/images/logoRJ_.png" class="logo">
       <h2>{{'FORM.registr' | translate}}</h2>
 
       <div class="w-100 login" dir="rtl">
@@ -99,7 +100,7 @@
 
 
     <div class="registration_form_" [formGroup]="playerInfoForm" *ngIf="registraionSrv.showForm == 'playerInfo'">
-      <img src="../../../assets/images/logoRJ_.png" class="logo">
+      <img src="assets/images/logoRJ_.png" class="logo">
       <h2>{{'FORM.player-info' | translate}}</h2>
       <div class="w-100 login" dir="rtl">
         <mat-form-field class="input mt-5 " appearance="outline">

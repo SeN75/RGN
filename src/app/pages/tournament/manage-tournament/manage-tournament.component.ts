@@ -2,7 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import { tournamentTest } from 'src/app/_common/globle';
 import { DialogService } from 'src/app/_services/dialog.service';
 import { TournamentService } from 'src/app/_services/tournament.service';
-import { Router } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { LoggerService } from 'src/app/_services/logger.service';
 @Component({
   selector: 'app-manage-tournament',
@@ -10,7 +10,11 @@ import { LoggerService } from 'src/app/_services/logger.service';
   styleUrls: ['./manage-tournament.component.scss']
 })
 export class ManageTournamentComponent implements OnInit {
-  constructor(public tournamentsSrv: TournamentService, public dialogSrv: DialogService, private router: Router, private logger: LoggerService) {
+  constructor(public tournamentsSrv: TournamentService, public dialogSrv: DialogService, private router: Router, private logger: LoggerService, private route: ActivatedRoute) {
+    const routeId = this.route.snapshot.paramMap.get('id');
+    if (routeId) {
+      localStorage.setItem('tournamentId', routeId);
+    }
     this.tournamentsSrv.getTournamentCheckLocalStorgae();
     // setTimeout(() => this.removeAllRules(), 5000)
   }

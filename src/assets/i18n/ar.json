@@ -3,7 +3,7 @@
         "language": "اللغة",
         "your-account": "حسابك",
         "login": "تسجيل دخول",
-        "logout":"تسجيل خروج",
+        "logout": "تسجيل خروج",
         "ar": "العربية - ar",
         "en": "الانجليزية - en",
         "date": "تاريخ",
@@ -32,7 +32,7 @@
         "request-title": "عنوان الطلب",
         "brief": "نبذه مختصره",
         "create-a-tournament": "انشاء بطولة",
-        "providing-sponsorship":"تقديم رعاية",
+        "providing-sponsorship": "تقديم رعاية",
         "name": "اسم البطوله",
         "number": "رقم البطوله",
         "date": "تاريخ البطوله",
@@ -56,7 +56,7 @@
         "manage": "ادارة البطولة",
         "save-as-draft": "حفظ كمسودة",
         "general": "عام",
-        "advance": "متقدم" ,
+        "advance": "متقدم",
         "timezone": "منطقة الزمنية",
         "clashes-within-a-league": "مواجهات ضمن دوري",
         "edit-clashes-within-a-league": "مواجهات ضمن دوري",
@@ -68,8 +68,8 @@
         "departure": "ذهاب",
         "random": "عشوائي",
         "group-qualifiers": "تصفيات ضمن مجموعات",
-        "simple-qualifiers":"تصفيات بسيطة",
-        "elimination":"موجهات الاقصاء",
+        "simple-qualifiers": "تصفيات بسيطة",
+        "elimination": "موجهات الاقصاء",
         "sort-by-priority": "ترتيب حسب الاولوية",
         "rounds-counts": "عدد الجولات",
         "first-place": "المركز الاول",
@@ -102,19 +102,18 @@
         "automatic": "تلقائي",
         "manual": "يدوي",
         "registration-based-on-dates": "التسجيل مبني على التاريخ"
-
     },
-    "FORM" : {
+    "FORM": {
         "registr": "تسجيل",
         "login": "تسجيل الدخول",
         "platform": "منصة اللعبة",
-        "agree":"اقر بقرائة الشروط و الاحكام " ,
+        "agree": "اقر بقرائة الشروط و الاحكام ",
         "login-to-your-account": "سجل دخولك لحسابك",
         "enter": "ادخل",
         "your-email": "بريدك الالكتروني",
-        "your-password":"كلمة مرورك",
+        "your-password": "كلمة مرورك",
         "rember-me": "تذكرني",
-        "forgot-your-password":"نسيت كلمه مرورك؟",
+        "forgot-your-password": "نسيت كلمه مرورك؟",
         "click-here": "اضغط هنا",
         "register-now": "سجل الان",
         "create-your-account": "انشاء حسابك",
@@ -139,17 +138,17 @@
         "country": "الدولة",
         "city": "المدينة",
         "player-info": "بيانات اللاعب",
-        "add" : "اضافة",
+        "add": "اضافة",
         "gender": "الجنس",
         "user-profile": "الملف الشخصي",
         "male": "ذكر",
-        "female":"انثى",
+        "female": "انثى",
         "edit-user-profile": "تحديث الملف الشخصي",
         "update": "تحديث",
         "edit-player": "تحديث بيانات الاعب",
         "add-player": "اضافة لاعب جديد",
         "ok": "تم",
-        "status":"الحاله",
+        "status": "الحاله",
         "email": "البريد الالكتروني",
         "mobile": "رقم الجوال",
         "no-data": "لا توجد بيانات",
@@ -162,7 +161,6 @@
         "no": "لا",
         "m": "ذكر",
         "f": "انثى"
-
     },
     "MATCH": {
         "last-matches-stats": "احصائيات اخر المباريات",
@@ -172,28 +170,63 @@
         "match-result": "نتيجة المبارة",
         "watch-replay": "مشاهده الاعاده"
     },
-    "GAME" : {
+    "GAME": {
         "games": "الالعاب",
         "game": "اللعبه"
     },
     "PLATFORM": {
         "platforms": "منصات اللعب",
         "platform": "منصة اللعب"
-
     },
     "SUCCESS": {
         "add": "تم الاضافة بنجاح",
         "update": "تم التحديث بنجاح",
-        "delete":"تم الحذف بنجاح",
+        "delete": "تم الحذف بنجاح",
         "new-tournament": "تم انشاء بطولة بنجاح",
-        "update-tournament": "تم تحديث البطوله بنجاح"
+        "update-tournament": "تم تحديث البطوله بنجاح",
+        "new-Player": "تم إنشاء بيانات اللاعب",
+        "new-game": "تمت إضافة اللعبة",
+        "new-playerFavoriteGame": "تمت إضافة اللعبة المفضلة",
+        "new-user": "تم إنشاء الحساب",
+        "registr-complete": "تم التسجيل بنجاح",
+        "remove-tournament": "تم حذف البطولة",
+        "tournament-player": "تم تحديث حالة المشارك",
+        "update-Game": "تم تحديث اللعبة",
+        "update-Player": "تم تحديث بيانات اللاعب",
+        "update-PlayerFavoriteGame": "تم تحديث اللعبة المفضلة",
+        "update-User": "تم تحديث الملف الشخصي"
     },
     "ERROR": {
-      "add": " خطاء اثناء الاضافة",
-      "update": " خطاء اثناء التحديث",
-      "delete":" خطاء اثناء الحذف",
+        "add": " خطاء اثناء الاضافة",
+        "update": " خطاء اثناء التحديث",
+        "delete": " خطاء اثناء الحذف",
         "new-tournament": "فشل انشاء بطولة ",
-        "update-tournament": "فشل تحديث البطوله "
+        "update-tournament": "فشل تحديث البطوله ",
+        "new-Player": "تعذر إنشاء اللاعب",
+        "new-game": "تعذرت إضافة اللعبة",
+        "new-playerFavoriteGame": "تعذرت إضافة اللعبة المفضلة",
+        "new-user": "تعذر إنشاء الحساب",
+        "registr-complete": "فشل التسجيل",
+        "tournament-player": "تعذر تحديث المشارك",
+        "update-Game": "تعذر تحديث اللعبة",
+        "update-Player": "تعذر تحديث اللاعب",
+        "update-PlayerFavoriteGame": "تعذر تحديث اللعبة المفضلة",
+        "update-User": "تعذر تحديث الملف",
+        "remove-tournament": "تعذر حذف البطولة"
+    },
+    "ERRORS": {
+        "new-Player": "تعذر إنشاء اللاعب",
+        "new-game": "تعذرت إضافة اللعبة",
+        "new-playerFavoriteGame": "تعذرت إضافة اللعبة المفضلة",
+        "new-tournament": "تعذر إنشاء البطولة",
+        "new-user": "تعذر إنشاء الحساب",
+        "registr-complete": "فشل التسجيل",
+        "tournament-player": "تعذر تحديث المشارك",
+        "update-Game": "تعذر تحديث اللعبة",
+        "update-Player": "تعذر تحديث اللاعب",
+        "update-PlayerFavoriteGame": "تعذر تحديث اللعبة المفضلة",
+        "update-User": "تعذر تحديث الملف",
+        "update-tournament": "تعذر تحديث البطولة",
+        "remove-tournament": "تعذر حذف البطولة"
     }
-
 }

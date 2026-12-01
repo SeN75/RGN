@@ -19,6 +19,8 @@ import { MatNativeDateModule } from '@angular/material/core';
 import { CarouselModule } from 'ngx-owl-carousel-2';
 import { MatSnackBarModule } from '@angular/material/snack-bar';
 import { Interceptor } from './_helper/interceptor';
+import { MockBackendInterceptor } from './_mocks/mock-backend.interceptor';
+import { environment } from 'src/environments/environment';
 
 // functions for translet service {
 export function HttpLoaderFactory(httpClient: HttpClient) {
@@ -56,6 +58,12 @@ export function HttpLoaderFactory(httpClient: HttpClient) {
       useClass: Interceptor,
       multi: true
     },
+    // Demo builds only: terminates every API request with in-memory mock data (must stay last).
+    ...(environment.useMocks ? [{
+      provide: HTTP_INTERCEPTORS,
+      useClass: MockBackendInterceptor,
+      multi: true
+    }] : []),
   ],
   bootstrap: [AppComponent]
 })

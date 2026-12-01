@@ -1,3 +1,4 @@
+import { environment } from 'src/environments/environment';
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, FormBuilder, Validators } from '@angular/forms';
 import { CountriesService } from 'src/app/_services/countries.service';
@@ -16,6 +17,7 @@ export class RegistationComponent implements OnInit {
   playerInfoForm: FormGroup | any;
   isNewUser: boolean = true;
   citites = citites;
+  demoHint = environment.demoHint;
   constructor(
     private formBuilder: FormBuilder,
     public registraionSrv: RegistraionService,
@@ -24,8 +26,8 @@ export class RegistationComponent implements OnInit {
 
   ngOnInit(): void {
     this.loginForm = this.formBuilder.group({
-      email: ['dev.alqarni@gmail.com'],
-      password: ['123456']
+      email: [environment.loginDefaults.email],
+      password: [environment.loginDefaults.password]
     });
     this.userInfoForm = this.formBuilder.group({
       fullname: [''],

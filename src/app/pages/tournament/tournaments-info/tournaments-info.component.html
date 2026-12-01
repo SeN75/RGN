@@ -43,12 +43,12 @@
     <div class="tournament_body row">
       <div class="col-12 col-md-6 col-lg-8">
         <h2 class="tilte">{{'TOURNAMENTS.discription' |translate}}</h2>
-        <p>{{(tournamentsSrv.tournaments.discription == '' ? tournamentsSrv.tournaments.discription: 'no
+        <p>{{(tournamentsSrv.tournaments.discription != '' ? tournamentsSrv.tournaments.discription: 'no
           discription')}}</p>
       </div>
       <div class="col-12 col-md-6 col-lg-4">
         <h2 class="tilte">{{'TOURNAMENTS.timezone' |translate}}</h2>
-        <p>{{(tournamentsSrv.tournaments.timezone == '' ? tournamentsSrv.tournaments.timezone: 'no
+        <p>{{(tournamentsSrv.tournaments.timezone != '' ? tournamentsSrv.tournaments.timezone: 'no
           timezone')}}</p>
         <h2 class="tilte">{{'TOURNAMENTS.prize' |translate}}</h2>
         <p>{{(tournamentsSrv.tournaments.prizes != '' ? tournamentsSrv.tournaments.prizes: 'no prizes')}}</p>

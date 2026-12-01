@@ -6,7 +6,7 @@ import { LanguageService } from 'src/app/_services/language.service';
 import { TournamentService } from 'src/app/_services/tournament.service';
 import { GamesService } from './../../../_services/games.service';
 import { DialogService } from './../../../_services/dialog.service';
-import { AngularFireStorage } from '@angular/fire/storage'
+import { environment } from 'src/environments/environment';
 import { LoggerService } from './../../../_services/logger.service';
 @Component({
   selector: 'app-tounaments-dialog',
@@ -20,7 +20,7 @@ export class TounamentsDialogComponent implements OnInit {
   games = [
     {
       id: 0,
-      logo: '../../../assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
+      logo: 'assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
       isSelected: false,
       platfroms: {
         pc: false,
@@ -31,7 +31,7 @@ export class TounamentsDialogComponent implements OnInit {
       }
     },
     {
-      logo: '../../../assets/images/games/egs-rocketleague-psyonixllc-s3-2560x1440-56d55e752216.jpg',
+      logo: 'assets/images/games/egs-rocketleague-psyonixllc-s3-2560x1440-56d55e752216.jpg',
       isSelected: false,
       platfroms: {
         pc: false,
@@ -42,7 +42,7 @@ export class TounamentsDialogComponent implements OnInit {
       }
     },
     {
-      logo: '../../../assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
+      logo: 'assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
       isSelected: false,
       platfroms: {
         pc: false,
@@ -53,7 +53,7 @@ export class TounamentsDialogComponent implements OnInit {
       }
     },
     {
-      logo: '../../../assets/images/games/league_of_legends_logo_wallpaper_by_xlzipx-d7z4i38.png',
+      logo: 'assets/images/games/league_of_legends_logo_wallpaper_by_xlzipx-d7z4i38.png',
       isSelected: false,
       platfroms: {
         pc: true,
@@ -208,6 +208,18 @@ export class TounamentsDialogComponent implements OnInit {
     this.onNoClick();
   }
   selectImg(event: any) {
-    this.createForm2.get('logo').setValue(event.target.files[0])
+    const file = event.target.files[0];
+    if (environment.useMocks && file) {
+      // Demo build: there is no storage backend, keep the picked image as a local data URL.
+      const reader = new FileReader();
+      reader.onload = () => {
+        const url = String(reader.result || '');
+        // keep the in-browser demo state small; larger images fall back to the placeholder
+        this.createForm2.get('logo').setValue(url.length < 400000 ? url : 'assets/images/no-image-icon-23485.png');
+      };
+      reader.readAsDataURL(file);
+      return;
+    }
+    this.createForm2.get('logo').setValue(file)
   }
 }

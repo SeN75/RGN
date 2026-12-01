@@ -1,3 +1,4 @@
+import { environment } from 'src/environments/environment';
 import { Component, OnInit } from '@angular/core';
 import { FormGroup, FormBuilder } from '@angular/forms';
 import { RegistraionService } from 'src/app/_services/registraion.service';
@@ -13,8 +14,8 @@ export class LoginComponent implements OnInit {
 
   ngOnInit(): void {
     this.loginForm = this.formBuilder.group({
-      email: ['dev.alqarni@gmail.com'],
-      password: ['123456']
+      email: [environment.loginDefaults.email],
+      password: [environment.loginDefaults.password]
     })
   }
   login() {

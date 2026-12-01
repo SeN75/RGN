@@ -170,3 +170,14 @@ button span {
 ::ng-deep .mat-select-value {
   color: rgb(255 255 255 / 87%);
 }
+
+.demo-hint {
+  margin-top: 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  color: #05c3de;
+  background: rgba(5, 195, 222, 0.1);
+}

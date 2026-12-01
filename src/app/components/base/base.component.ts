@@ -10,15 +10,15 @@ export class BaseComponent implements OnInit {
 
   games = [
     {
-      logo: '../../../assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
+      logo: 'assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
       isSelected: false
     },
     {
-      logo: '../../../assets/images/games/egs-rocketleague-psyonixllc-s3-2560x1440-56d55e752216.jpg',
+      logo: 'assets/images/games/egs-rocketleague-psyonixllc-s3-2560x1440-56d55e752216.jpg',
       isSelected: false
     },
     {
-      logo: '../../../assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
+      logo: 'assets/images/games/d8b511aa-87ad-4780-9bc2-fce0e4e272cbfifa-21-intros.jpg',
       isSelected: false
     }
   ]
